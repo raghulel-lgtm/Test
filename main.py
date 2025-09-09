@@ -7,7 +7,8 @@ def feature_a():
     return f"Feature A: Hello! Today's date is {today}"
   
 def feature_b(text):
-    return f"Feature B: {text[::-1]}"  # Reverse the input text
+    reversed_text = text[::-1]
+    return f"Feature B: {reversed_text.upper()}"
   
 if __name__ == "__main__":
     print(feature_a())
