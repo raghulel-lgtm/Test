@@ -1,8 +1,11 @@
 # main.py
  
-def feature_a():
-    return "Feature A: Hello, World!"
+from datetime import date
  
+def feature_a():
+    today = date.today().strftime("%Y-%m-%d")
+    return f"Feature A: Hello! Today's date is {today}"
+  
 def feature_b(text):
     return f"Feature B: {text[::-1]}"  # Reverse the input text
   
